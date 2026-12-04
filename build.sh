@@ -5,7 +5,7 @@ cd "$(dirname "$0")"
 
 APP="build/Wipe.app"
 VERSION="$(tr -d '[:space:]' < VERSION)"
-BUILD_NUMBER="${BUILD_NUMBER:-2}"
+BUILD_NUMBER="${BUILD_NUMBER:-3}"
 ARCH="${ARCH:-$(uname -m)}"
 
 if [[ ! "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || [[ ! "$BUILD_NUMBER" =~ ^[0-9]+$ ]]; then

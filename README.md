@@ -60,13 +60,13 @@ Wipe 使用 **SwiftUI + AppKit** 编写，没有第三方包依赖，无需账�
 
 **系统要求：macOS 13.0 或更高版本；当前预编译安装包适用于 Apple Silicon（arm64）。**
 
-前往 [最新版本](https://github.com/FranckStone/wipe/releases/latest) 下载，或直接获取 v1.0.1：
+前往 [最新版本](https://github.com/FranckStone/wipe/releases/latest) 下载，或直接获取 v1.0.2：
 
 | 文件 | 用途 |
 | :--- | :--- |
-| [Wipe-1.0.1-arm64.dmg](https://github.com/FranckStone/wipe/releases/download/v1.0.1/Wipe-1.0.1-arm64.dmg) | 推荐。打开后将 Wipe 拖入 Applications |
-| [Wipe-1.0.1-arm64.zip](https://github.com/FranckStone/wipe/releases/download/v1.0.1/Wipe-1.0.1-arm64.zip) | 解压后将 `Wipe.app` 移入 Applications |
-| [SHA256SUMS.txt](https://github.com/FranckStone/wipe/releases/download/v1.0.1/SHA256SUMS.txt) | 校验下载文件是否完整 |
+| [Wipe-1.0.2-arm64.dmg](https://github.com/FranckStone/wipe/releases/download/v1.0.2/Wipe-1.0.2-arm64.dmg) | 推荐。打开后将 Wipe 拖入 Applications |
+| [Wipe-1.0.2-arm64.zip](https://github.com/FranckStone/wipe/releases/download/v1.0.2/Wipe-1.0.2-arm64.zip) | 解压后将 `Wipe.app` 移入 Applications |
+| [SHA256SUMS.txt](https://github.com/FranckStone/wipe/releases/download/v1.0.2/SHA256SUMS.txt) | 校验下载文件是否完整 |
 
 ### 首次打开
 
@@ -164,7 +164,7 @@ open build/Wipe.app
 | 配置 | 默认值 | 说明 |
 | :--- | :--- | :--- |
 | `VERSION` 文件 | 当前仓库版本 | 应用版本号，格式为 `x.y.z` |
-| `BUILD_NUMBER` | `2` | 内部构建号，可通过环境变量覆盖 |
+| `BUILD_NUMBER` | `3` | 内部构建号，可通过环境变量覆盖 |
 | `ARCH` | 当前机器架构 | 支持 `arm64` 或 `x86_64` |
 | `SIGN_IDENTITY` | `-` | ad-hoc 签名；可设置为本机代码签名证书名称或标识 |
 

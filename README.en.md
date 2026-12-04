@@ -60,13 +60,13 @@ These screenshots show the app running on macOS. **The app interface is currentl
 
 **Requirements: macOS 13.0 or later. Current prebuilt downloads are for Apple Silicon (arm64).**
 
-Visit the [latest release](https://github.com/FranckStone/wipe/releases/latest), or download v1.0.1 directly:
+Visit the [latest release](https://github.com/FranckStone/wipe/releases/latest), or download v1.0.2 directly:
 
 | File | Purpose |
 | :--- | :--- |
-| [Wipe-1.0.1-arm64.dmg](https://github.com/FranckStone/wipe/releases/download/v1.0.1/Wipe-1.0.1-arm64.dmg) | Recommended. Open it and drag Wipe into Applications |
-| [Wipe-1.0.1-arm64.zip](https://github.com/FranckStone/wipe/releases/download/v1.0.1/Wipe-1.0.1-arm64.zip) | Extract it and move `Wipe.app` into Applications |
-| [SHA256SUMS.txt](https://github.com/FranckStone/wipe/releases/download/v1.0.1/SHA256SUMS.txt) | Verify the downloaded files |
+| [Wipe-1.0.2-arm64.dmg](https://github.com/FranckStone/wipe/releases/download/v1.0.2/Wipe-1.0.2-arm64.dmg) | Recommended. Open it and drag Wipe into Applications |
+| [Wipe-1.0.2-arm64.zip](https://github.com/FranckStone/wipe/releases/download/v1.0.2/Wipe-1.0.2-arm64.zip) | Extract it and move `Wipe.app` into Applications |
+| [SHA256SUMS.txt](https://github.com/FranckStone/wipe/releases/download/v1.0.2/SHA256SUMS.txt) | Verify the downloaded files |
 
 ### First launch
 
@@ -164,7 +164,7 @@ This command stops any running Wipe process and **replaces `/Applications/Wipe.a
 | Setting | Default | Description |
 | :--- | :--- | :--- |
 | `VERSION` file | Current repository version | App version in `x.y.z` format |
-| `BUILD_NUMBER` | `2` | Internal build number; override with an environment variable |
+| `BUILD_NUMBER` | `3` | Internal build number; override with an environment variable |
 | `ARCH` | Host architecture | Accepts `arm64` or `x86_64` |
 | `SIGN_IDENTITY` | `-` | Ad-hoc signing; set it to the name or identifier of a local code-signing certificate |
 
